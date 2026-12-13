@@ -1,0 +1,1052 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Anshul, house DJ and drone, Bangkok</title>
+<meta name="description" content="Anshul. House DJ with live guitar, drone and 360 video. Bangkok, from Los Angeles. Book a DJ night or a drone shoot.">
+<meta name="theme-color" content="#1a0b2e">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0' stop-color='%23ff6b4a'/%3E%3Cstop offset='.55' stop-color='%23c2185b'/%3E%3Cstop offset='1' stop-color='%231a0b2e'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='64' height='64' rx='18' fill='url(%23g)'/%3E%3Ccircle cx='32' cy='32' r='17' fill='none' stroke='%23fff7f0' stroke-width='5'/%3E%3Ccircle cx='46' cy='18' r='3.5' fill='%23f4d9b8'/%3E%3C/svg%3E">
+<script>
+/* Room hook: runs before the room scripts so a Step message scrolls this page first. */
+addEventListener('message', e => { const m = e.data; if (m && m.type === 'design-room' && m.step) { const el = document.querySelector('[data-step="' + m.step + '"]'); if (el) { document.querySelectorAll('[data-step]').forEach(x => x.classList.toggle('is-active', x === el)); el.scrollIntoView({ behavior: 'instant', block: 'start' }); } } });
+/* Theme before first paint. Dark unless he picked light. */
+(function () {
+  var r = document.documentElement;
+  try {
+    r.setAttribute('data-theme', localStorage.getItem('anshulvm-v2-d5-theme') === 'light' ? 'light' : 'dark');
+  } catch (e) {}
+  r.classList.add('js');
+  if (matchMedia('(prefers-reduced-motion: reduce)').matches) r.classList.add('calm');
+})();
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Outfit:wght@400..900&display=swap">
+<link rel="preload" as="image" href="media/hero-5-dj-fireworks.webp">
+<style>
+/* ---------- tokens ---------- */
+:root {
+  --coral: #ff6b4a; --magenta: #c2185b; --violet: #1a0b2e; --sand: #f4d9b8; --cream: #fff7f0; --plum: #2a1030;
+  --ease: cubic-bezier(.2, .7, .2, 1);
+  --rail-w: 272px;
+
+  --display: 'Outfit', system-ui, -apple-system, sans-serif;
+  --body: 'Outfit', system-ui, -apple-system, sans-serif;
+  --d-weight: 800; --d-track: -0.025em; --d-lead: .92;
+  --wm-weight: 900; --wm-track: -0.02em; /* the ANSHUL wordmark: caps want a touch more air than sentence-case heads */
+
+  /* dark (default) */
+  --page: #140823;
+  --text: #fff7f0; --text-2: rgba(255, 247, 240, .8); --text-3: rgba(255, 247, 240, .66);
+  --surface: #1a0b2e; --glass: rgba(26, 11, 46, .46); --glass-strong: rgba(30, 12, 52, .9); --line: rgba(255, 247, 240, .2);
+  --scrim-top: linear-gradient(to bottom, rgba(20, 8, 35, .8), rgba(20, 8, 35, .35) 60%, rgba(20, 8, 35, 0));
+  --scrim-bot: linear-gradient(to top, rgba(20, 8, 35, .96) 0%, rgba(20, 8, 35, .74) 26%, rgba(20, 8, 35, 0) 56%);
+  --tint: rgba(22, 8, 40, .62);
+  --btn-bg: #f4d9b8; --btn-fg: #2a0f24;
+  --btn2-bg: rgba(26, 11, 46, .38); --btn2-fg: #fff7f0; --btn2-line: rgba(255, 247, 240, .5);
+  --chip-bg: #f4d9b8; --chip-fg: #2a0f24; --chip-line: rgba(255, 247, 240, 0);
+  --seg-track: rgba(255, 247, 240, .3); --seg-fill: #fff7f0;
+  --plate-bg: transparent; --plate-fg: inherit; --plate-pad: 0; --cap-shadow: 0 2px 22px rgba(20, 8, 35, .6), 0 1px 2px rgba(20, 8, 35, .5);
+  --card-bg: radial-gradient(130% 70% at 50% -6%, rgba(255, 107, 74, .78), rgba(194, 24, 91, .5) 38%, rgba(26, 11, 46, 0) 74%), linear-gradient(#1a0b2e, #12061f);
+  --focus: #f4d9b8;
+  --shadow: 0 40px 90px rgba(8, 2, 16, .6), 0 6px 18px rgba(8, 2, 16, .45);
+  --bd-filter: blur(56px) saturate(1.45) brightness(.78);
+  --bd-grade: linear-gradient(160deg, rgba(255, 107, 74, .38), rgba(194, 24, 91, .3) 45%, rgba(26, 11, 46, .78));
+  color-scheme: dark;
+}
+:root[data-theme="light"] {
+  --page: #ffe8dc;
+  --text: #2a1030; --text-2: rgba(42, 16, 48, .82); --text-3: rgba(42, 16, 48, .7);
+  --surface: #ffe8dc; --glass: rgba(255, 240, 232, .72); --glass-strong: rgba(255, 242, 236, .96); --line: rgba(42, 16, 48, .16);
+  --scrim-top: linear-gradient(to bottom, rgba(255, 232, 220, .94), rgba(255, 232, 220, .7) 62%, rgba(255, 232, 220, 0));
+  --scrim-bot: linear-gradient(to top, rgba(255, 226, 214, .9) 0%, rgba(255, 226, 214, .4) 22%, rgba(255, 226, 214, 0) 40%);
+  --tint: rgba(255, 232, 220, .8);
+  --btn-bg: #c2185b; --btn-fg: #fff7f0;
+  --btn2-bg: rgba(255, 247, 240, .82); --btn2-fg: #2a1030; --btn2-line: rgba(42, 16, 48, .42);
+  --chip-bg: #fff7f0; --chip-fg: #2a1030; --chip-line: rgba(194, 24, 91, .28);
+  --seg-track: rgba(42, 16, 48, .2); --seg-fill: #2a1030;
+  --plate-bg: #fff1e8; --plate-fg: #2a1030; --plate-pad: .08em .32em; --cap-shadow: none;
+  --card-bg: radial-gradient(130% 70% at 50% -6%, rgba(255, 107, 74, .55), rgba(242, 150, 150, .5) 40%, rgba(255, 232, 220, 0) 78%), linear-gradient(#ffeee6, #ffe0d3);
+  --focus: #c2185b;
+  --shadow: 0 40px 90px rgba(194, 24, 91, .22), 0 6px 18px rgba(42, 16, 48, .14);
+  --bd-filter: blur(56px) saturate(1.2) brightness(1.18);
+  --bd-grade: linear-gradient(160deg, rgba(255, 232, 220, .78), rgba(255, 214, 201, .7) 50%, rgba(244, 170, 176, .72));
+  color-scheme: light;
+}
+
+/* ---------- geometry: phone full-bleed, or a 9:16 stack on wider screens ---------- */
+:root { --vh: 100vh; --edge: 0px; --gap: 0px; --r: 0px; --col-h: var(--vh); --col-w: 100%; --wide-w: calc(100% - 24px); --safe-t: env(safe-area-inset-top, 0px); --safe-b: env(safe-area-inset-bottom, 0px); }
+@supports (height: 100dvh) { :root { --vh: 100dvh; } }
+@media (min-aspect-ratio: 3/4) and (min-height: 560px) {
+  :root { --edge: 24px; --gap: 24px; --r: 28px; --col-h: calc(var(--vh) - 48px); --col-w: calc(var(--col-h) * 9 / 16); --wide-w: min(calc(var(--col-w) * 1.58), calc(100vw - 56px)); }
+}
+@media (min-width: 1100px) and (min-aspect-ratio: 3/4) and (min-height: 560px) {
+  :root { --wide-w: min(calc(var(--col-w) * 1.58), calc(100vw - 2 * (var(--rail-w) + 80px))); }
+}
+
+/* ---------- base ---------- */
+*, *::before, *::after { box-sizing: border-box; }
+* { font-style: normal !important; }
+html { scroll-snap-type: y mandatory; background: var(--page); color: var(--text); -webkit-text-size-adjust: 100%; scrollbar-width: none; }
+html::-webkit-scrollbar { display: none; }
+body { margin: 0; font-family: var(--body); font-size: 16px; line-height: 1.45; font-synthesis: none; -webkit-font-smoothing: antialiased; background: var(--page); transition: background-color .4s; }
+a { color: inherit; }
+img, video, canvas { display: block; }
+button { font: inherit; color: inherit; }
+:focus-visible { outline: 3px solid var(--focus); outline-offset: 3px; }
+.sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+svg.i { width: 20px; height: 20px; flex: none; fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+svg.i.f { fill: currentColor; stroke: none; }
+.tap { position: relative; cursor: pointer; touch-action: manipulation; -webkit-tap-highlight-color: transparent; }
+.tap::after { content: ""; position: absolute; inset: 0; border-radius: inherit; background: currentColor; opacity: 0; transition: opacity .12s; pointer-events: none; }
+@media (hover: hover) { .tap:hover::after { opacity: .08; } }
+.tap:focus-visible::after { opacity: .1; }
+.tap:active::after { opacity: .14; }
+
+/* ---------- backdrop: blurred, warm-graded copy of the current loop (wide screens) ---------- */
+.backdrop { position: fixed; inset: 0; overflow: hidden; z-index: 0; display: none; background: var(--page); pointer-events: none; }
+.bd { position: absolute; inset: -12%; background-size: cover; background-position: center; filter: var(--bd-filter); opacity: 0; transition: opacity 1s ease; }
+.bd.on { opacity: 1; }
+.bd-live { position: absolute; inset: -12%; width: 124%; height: 124%; filter: var(--bd-filter); opacity: 0; transition: opacity 1.2s ease; }
+.bd-live.on { opacity: .9; }
+:root[data-theme="light"] .bd-live.on { opacity: .55; }
+.bd-grade { position: absolute; inset: 0; background: var(--bd-grade); }
+.bd-grain { position: absolute; inset: 0; opacity: .1; mix-blend-mode: overlay; background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E"); }
+@media (min-aspect-ratio: 3/4) and (min-height: 560px) { .backdrop { display: block; } }
+
+/* ---------- the stack ---------- */
+main { position: relative; z-index: 1; display: flex; flex-direction: column; align-items: center; gap: var(--gap); padding: var(--edge) 0; }
+.sec { display: flex; flex-direction: column; gap: var(--gap); width: var(--col-w); scroll-margin-top: var(--edge); }
+.panel { position: relative; width: var(--col-w); height: var(--col-h); scroll-snap-align: center; scroll-snap-stop: always; container-type: size; }
+.stage { position: absolute; inset: 0; transform: scale(var(--z, 1)); transform-origin: 50% 50%; }
+.fill { position: absolute; inset: 0; overflow: hidden; border-radius: var(--r); background: var(--surface); box-shadow: var(--shadow); }
+.media { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; transform: scale(1.07); transition: transform 1.3s var(--ease); }
+.panel.is-current .media { transform: scale(1); }
+.media.blur { filter: blur(28px) saturate(1.3); transform: scale(1.2); }
+.panel.is-current .media.blur { transform: scale(1.15); }
+.tint { position: absolute; inset: 0; background: var(--tint); }
+.scrim { position: absolute; inset: 0; border-radius: var(--r); background: var(--scrim-bot); pointer-events: none; }
+.dim { position: absolute; inset: 0; border-radius: var(--r); background: #0e0419; opacity: var(--dim, 0); pointer-events: none; }
+:root[data-theme="light"] .dim { background: #fff1ea; }
+.content { position: absolute; inset: 0; display: flex; flex-direction: column; padding: calc(var(--safe-t) + 112px) 16px calc(var(--safe-b) + 22px); }
+.foot { margin-top: auto; display: flex; flex-direction: column; gap: 12px; }
+
+/* captions: type in word by word */
+.cap { margin: 0; font-family: var(--display); font-weight: var(--d-weight); letter-spacing: var(--d-track); line-height: var(--d-lead); font-size: clamp(30px, 10.4cqi, 64px); text-wrap: balance; }
+.cap.m { font-size: clamp(26px, 8.6cqi, 52px); }
+.cap.s { font-size: clamp(20px, 6.2cqi, 34px); line-height: 1.04; }
+.sub { margin: 0; font-size: clamp(16px, 4.6cqi, 22px); line-height: 1.3; color: var(--text-2); font-weight: 500; }
+.meta { margin: 0; font-size: 13px; line-height: 1.35; color: var(--text-3); font-weight: 600; letter-spacing: .01em; }
+.pl { color: var(--text); text-shadow: var(--cap-shadow); }
+:root[data-theme="light"] .pl { background: var(--plate-bg); color: var(--plate-fg); padding: var(--plate-pad); border-radius: 8px; -webkit-box-decoration-break: clone; box-decoration-break: clone; text-shadow: none; box-shadow: 0 6px 18px rgba(42, 16, 48, .14); }
+:root[data-theme="light"] .cap .pl { border-radius: 10px; line-height: 1.22; }
+.js .w { display: inline-block; opacity: 0; transform: translateY(.45em); filter: blur(5px); transition: opacity .32s ease-out, transform .5s var(--ease), filter .4s ease-out; transition-delay: 0s; }
+.js .panel.is-current .w { opacity: 1; transform: none; filter: none; transition-delay: calc(var(--i, 0) * 75ms + 140ms); }
+.calm .w { opacity: 1 !important; transform: none !important; filter: none !important; transition: none !important; }
+
+/* stickers */
+.sticker { align-self: flex-start; display: inline-flex; align-items: center; gap: 8px; padding: 8px 14px; border-radius: 12px; background: var(--chip-bg); color: var(--chip-fg); font-weight: 700; font-size: 14px; line-height: 1.2; box-shadow: 0 10px 26px rgba(20, 8, 35, .3); transform: rotate(-2deg); }
+.sticker .n { font-weight: 600; opacity: .72; }
+.sticker.line { display: block; width: fit-content; font-family: var(--display); font-weight: var(--d-weight); letter-spacing: var(--d-track); font-size: clamp(17px, 4.9cqi, 24px); padding: 10px 16px; border-radius: 14px; max-width: 92%; line-height: 1.1; }
+
+/* buttons */
+.btn { display: inline-flex; align-items: center; justify-content: center; gap: 10px; min-height: 52px; padding: 0 20px; border-radius: 999px; font: 700 15px/1.15 var(--body); text-decoration: none; text-align: center; transition: transform .16s var(--ease), box-shadow .25s; }
+.btn:active { transform: scale(.97); }
+.btn-1 { color: var(--btn-fg); border: 2px solid transparent; background: linear-gradient(var(--btn-bg), var(--btn-bg)) padding-box, linear-gradient(115deg, var(--coral), var(--magenta)) border-box; box-shadow: 0 12px 30px rgba(194, 24, 91, .34); }
+.btn-2 { color: var(--btn2-fg); background: var(--btn2-bg); border: 1.5px solid var(--btn2-line); -webkit-backdrop-filter: blur(12px); backdrop-filter: blur(12px); }
+.btns { display: grid; gap: 10px; }
+.cross { align-self: center; display: inline-flex; align-items: center; gap: 8px; min-height: 44px; padding: 0 14px; border-radius: 999px; font-weight: 700; font-size: 14px; text-decoration: none; color: var(--text); }
+.watch { display: flex; flex-wrap: wrap; gap: 8px; }
+.chip-link { display: inline-flex; align-items: center; gap: 8px; min-height: 44px; padding: 0 16px 0 13px; border-radius: 999px; font-weight: 700; font-size: 14px; text-decoration: none; color: var(--btn2-fg); background: var(--btn2-bg); border: 1.5px solid var(--btn2-line); -webkit-backdrop-filter: blur(12px); backdrop-filter: blur(12px); }
+.chip-link svg.i { width: 18px; height: 18px; }
+
+/* ---------- chrome: story bars + identity row, pinned over the current panel ---------- */
+.chrome { position: fixed; z-index: 30; top: var(--edge); left: 50%; width: var(--col-w); transform: translateX(-50%); padding: calc(var(--safe-t) + 6px) 10px 0; pointer-events: none; container-type: inline-size; }
+.chrome::before { content: ""; position: absolute; inset: 0 0 -34px; border-radius: var(--r) var(--r) 0 0; background: var(--scrim-top); pointer-events: none; z-index: -1; transition: opacity .3s; }
+.chrome > * { pointer-events: auto; }
+.tabs { display: grid; grid-template-columns: repeat(4, 1fr); gap: 6px; }
+.tab { appearance: none; background: none; border: 0; border-radius: 8px; padding: 6px 0 4px; min-height: 44px; display: flex; flex-direction: column; justify-content: flex-start; gap: 7px; color: var(--text); text-align: left; font-family: var(--body); }
+.segs { display: flex; gap: 3px; height: 3px; width: 100%; }
+.seg { flex: 1; height: 3px; border-radius: 3px; background: var(--seg-track); overflow: hidden; }
+.seg > span { display: block; height: 100%; width: 100%; background: var(--seg-fill); transform-origin: 0 50%; transform: scaleX(0); }
+.tab-l { font-size: 12px; font-weight: 700; line-height: 1; opacity: .66; transition: opacity .25s; padding-left: 1px; }
+.tab[aria-current="true"] .tab-l { opacity: 1; }
+.who-row { display: flex; align-items: center; justify-content: space-between; gap: 8px; margin-top: 2px; }
+.who { display: inline-flex; align-items: center; gap: 10px; min-height: 44px; padding: 0 10px 0 2px; border-radius: 999px; text-decoration: none; color: var(--text); min-width: 0; }
+.ring { position: relative; width: 38px; height: 38px; border-radius: 50%; padding: 2px; background: conic-gradient(from 200deg, var(--coral), var(--sand), var(--magenta), var(--coral)); flex: none; }
+.ring img { width: 100%; height: 100%; border-radius: 50%; object-fit: cover; object-position: 40% 10%; border: 2px solid var(--surface); }
+.who-n { font-weight: 700; font-size: 15px; }
+.who-s { font-size: 13px; font-weight: 600; color: var(--text-3); white-space: nowrap; }
+.ctrls { display: flex; align-items: center; gap: 4px; }
+.ibtn { width: 44px; height: 44px; border-radius: 50%; border: 0; background: transparent; display: grid; place-items: center; color: var(--text); }
+.ibtn svg.i { width: 22px; height: 22px; transition: transform .35s var(--ease), opacity .2s; }
+.theme-btn .moon { position: absolute; }
+:root[data-theme="dark"] .theme-btn .moon, :root:not([data-theme="light"]) .theme-btn .moon { opacity: 0; transform: rotate(-60deg) scale(.6); }
+:root[data-theme="light"] .theme-btn .sun { opacity: 0; transform: rotate(60deg) scale(.6); }
+:root[data-theme="light"] .theme-btn .moon { opacity: 1; transform: none; }
+.book-chip { display: inline-flex; align-items: center; gap: 7px; height: 44px; padding: 0 16px 0 13px; margin-left: 2px; border-radius: 999px; border: 2px solid transparent; font-weight: 800; font-size: 14px; color: var(--btn-fg); background: linear-gradient(var(--btn-bg), var(--btn-bg)) padding-box, linear-gradient(115deg, var(--coral), var(--magenta)) border-box; }
+.book-chip .dot { width: 8px; height: 8px; border-radius: 50%; background: var(--coral); box-shadow: 0 0 0 0 rgba(255, 107, 74, .6); animation: pulse 2.4s infinite; }
+:root[data-theme="light"] .book-chip .dot { background: #ffd2c2; }
+@keyframes pulse { 0% { box-shadow: 0 0 0 0 rgba(255, 107, 74, .55); } 70% { box-shadow: 0 0 0 8px rgba(255, 107, 74, 0); } 100% { box-shadow: 0 0 0 0 rgba(255, 107, 74, 0); } }
+
+/* ---------- panel: first screen ---------- */
+.p-hero .scrim { background: linear-gradient(to top, rgba(20, 8, 35, .97) 0%, rgba(20, 8, 35, .8) 30%, rgba(20, 8, 35, 0) 62%); }
+:root[data-theme="light"] .p-hero .scrim { background: var(--scrim-bot); }
+.wordmark { margin: 0 0 2px; font-family: var(--display); font-weight: var(--wm-weight); letter-spacing: var(--wm-track); line-height: .86; font-size: 19cqi; white-space: nowrap; }
+.wordmark .pl { display: inline-block; }
+:root[data-theme="light"] .wordmark .pl { padding: .1em .16em .02em; border-radius: 14px; }
+.bio { margin: 0; display: flex; flex-direction: column; align-items: flex-start; gap: 4px; font-size: clamp(16px, 4.7cqi, 22px); font-weight: 600; line-height: 1.25; }
+.bio .loc { font-size: clamp(14px, 3.9cqi, 18px); font-weight: 500; }
+.bio .loc.pl { color: var(--text-2); }
+:root[data-theme="light"] .bio .loc.pl { color: var(--plate-fg); }
+.doors { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin-top: 6px; }
+.door { flex-direction: column; gap: 6px; min-height: 72px; padding: 10px 8px; border-radius: 22px; font-size: 15px; }
+.door svg.i { width: 24px; height: 24px; }
+.hint { margin: 2px 0 0; align-self: center; display: inline-flex; align-items: center; gap: 6px; font-size: 13px; font-weight: 600; color: var(--text-2); }
+.hint svg.i { width: 16px; height: 16px; animation: bob 1.8s var(--ease) infinite; }
+@keyframes bob { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(4px); } }
+.hint .h-wide { display: none; }
+@media (min-aspect-ratio: 3/4) and (min-height: 560px) { .hint .h-narrow { display: none; } .hint .h-wide { display: inline; } }
+
+/* ---------- panel: photos (carousel post) ---------- */
+.p-photos .content { align-items: center; gap: 12px; padding-bottom: calc(var(--safe-b) + 18px); }
+.post { position: relative; width: min(100%, calc((100cqh - 290px) * .75)); flex: none; }
+.car { display: flex; overflow-x: auto; scroll-snap-type: x mandatory; border-radius: 18px; aspect-ratio: 3 / 4; scrollbar-width: none; overscroll-behavior-x: contain; box-shadow: 0 24px 60px rgba(8, 2, 16, .45); background: #12061f; cursor: pointer; }
+.car::-webkit-scrollbar { display: none; }
+.slide { flex: 0 0 100%; margin: 0; scroll-snap-align: start; overflow: hidden; }
+.slide img { width: 100%; height: 100%; object-fit: cover; transform: scale(1.001); transition: transform 4.5s linear; }
+.slide.on img { transform: scale(1.06); }
+.calm .slide img { transition: none; transform: none; }
+.count { position: absolute; top: 12px; right: 12px; padding: 5px 10px; border-radius: 999px; background: rgba(20, 8, 35, .62); color: #fff7f0; font-size: 12px; font-weight: 700; font-variant-numeric: tabular-nums; pointer-events: none; }
+.car-btn { position: absolute; top: 50%; width: 44px; height: 44px; margin-top: -22px; border-radius: 50%; border: 0; display: none; place-items: center; background: rgba(255, 247, 240, .88); color: #2a1030; box-shadow: 0 8px 20px rgba(8, 2, 16, .3); }
+.car-btn.prev { left: 10px; } .car-btn.next { right: 10px; }
+@media (hover: hover) and (pointer: fine) { .car-btn { display: grid; } }
+.dots { display: flex; gap: 5px; justify-content: center; }
+.dots span { width: 6px; height: 6px; border-radius: 50%; background: var(--text); opacity: .3; transition: opacity .25s, transform .25s; }
+.dots span.on { opacity: 1; transform: scale(1.25); }
+.p-photos .cap-wrap { align-self: stretch; display: flex; flex-direction: column; gap: 6px; }
+
+/* ---------- panel: landscape clips (16:9 over their own blur) ---------- */
+.p-wide .content { justify-content: center; gap: 18px; }
+.wide { align-self: center; width: var(--wide-w); flex: none; aspect-ratio: 16 / 9; position: relative; border-radius: 18px; overflow: hidden; box-shadow: 0 30px 80px rgba(8, 2, 16, .55), 0 0 0 1px rgba(255, 247, 240, .08); background: #12061f; transform: translateY(14px) scale(.96); opacity: .4; transition: transform .9s var(--ease), opacity .7s ease; }
+.panel.is-current .wide { transform: none; opacity: 1; }
+.calm .wide { transform: none; opacity: 1; transition: none; }
+.wide video { width: 100%; height: 100%; object-fit: cover; }
+.wide-cap { display: flex; flex-direction: column; gap: 10px; }
+.wide-top { display: flex; align-items: center; gap: 8px; }
+
+/* ---------- panels: cards (venues, booking) ---------- */
+.p-card .content { gap: 14px; }
+.p-dj-book .content { justify-content: flex-end; }
+@media (min-aspect-ratio: 3/4) and (min-height: 560px) { .p-dj-book .content { justify-content: center; } }
+.venues { display: flex; flex-direction: column; gap: 10px; margin: 0; padding: 0; list-style: none; }
+.venues h3 { margin: 0 0 6px; font-size: 13px; font-weight: 700; color: var(--text-3); }
+.vlist { display: flex; flex-wrap: wrap; gap: 7px; margin: 0; padding: 0; list-style: none; }
+.vlist li { padding: 7px 13px; border-radius: 999px; background: var(--chip-bg); color: var(--chip-fg); border: 1px solid var(--chip-line); font-weight: 700; font-size: 14px; line-height: 1.2; opacity: 0; transform: translateY(8px) scale(.94); transition: opacity .35s ease, transform .5s var(--ease); }
+.panel.is-current .vlist li { opacity: 1; transform: none; transition-delay: calc(var(--i, 0) * 55ms + 250ms); }
+.calm .vlist li, html:not(.js) .vlist li { opacity: 1; transform: none; transition: none; }
+.set { display: flex; align-items: center; gap: 14px; min-height: 64px; padding: 10px 14px 10px 10px; border-radius: 18px; text-decoration: none; color: var(--text); background: var(--glass); border: 1px solid var(--line); -webkit-backdrop-filter: blur(12px); backdrop-filter: blur(12px); }
+.set .yt { width: 48px; height: 48px; border-radius: 13px; display: grid; place-items: center; background: linear-gradient(135deg, var(--coral), var(--magenta)); color: #fff7f0; flex: none; }
+.set .yt svg.i { width: 24px; height: 24px; }
+.set b { display: block; font-size: 16px; }
+.set span span { display: block; font-size: 13px; color: var(--text-3); font-weight: 600; }
+.set .go { margin-left: auto; opacity: .7; }
+.book-h { margin: 6px 0 0; font-family: var(--display); font-weight: var(--d-weight); letter-spacing: var(--d-track); font-size: clamp(22px, 6.6cqi, 34px); line-height: 1; }
+
+/* drone end card: jeep loop under a heavy tint */
+.p-end .content { justify-content: flex-end; gap: 14px; }
+.p-end .lead { font-size: clamp(44px, 15cqi, 88px); line-height: .9; }
+
+/* final panel: profile card */
+.p-final .fill { background: var(--card-bg); }
+.p-final .content { align-items: center; text-align: center; justify-content: center; gap: 14px; padding-top: calc(var(--safe-t) + 104px); }
+.big-ring { --rs: clamp(108px, 34cqi, 168px); position: relative; display: block; width: var(--rs); height: var(--rs); min-height: 0; border-radius: 50%; padding: 4px; flex: none; }
+.big-ring::before { content: ""; position: absolute; inset: 0; border-radius: 50%; background: conic-gradient(from 0deg, var(--coral), var(--sand), var(--magenta), var(--coral)); animation: spin 6s linear infinite; }
+.big-ring img { position: relative; width: 100%; height: 100%; border-radius: 50%; object-fit: cover; object-position: 44% 16%; border: 4px solid var(--surface); }
+@keyframes spin { to { transform: rotate(360deg); } }
+.calm .big-ring::before, .calm .hl-ring::before { animation: none; }
+.fin-name { margin: 0; font-family: var(--display); font-weight: var(--wm-weight); letter-spacing: var(--wm-track); font-size: clamp(30px, 10cqi, 56px); line-height: .9; }
+.fin-handle { margin: -4px 0 0; font-size: 14px; font-weight: 600; color: var(--text-3); }
+.p-final .cap { font-size: clamp(26px, 8.2cqi, 46px); }
+.p-final .btns { width: 100%; }
+.follow { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; width: 100%; }
+.follow a { display: flex; align-items: center; gap: 10px; min-height: 56px; padding: 8px 12px; border-radius: 16px; text-decoration: none; text-align: left; color: var(--text); background: var(--glass); border: 1px solid var(--line); }
+.follow b { display: block; font-size: 14px; line-height: 1.15; }
+.follow span span { display: block; font-size: 12px; color: var(--text-3); font-weight: 600; }
+.fine { margin: 2px 0 0; display: flex; align-items: center; justify-content: center; gap: 6px; flex-wrap: wrap; font-size: 12px; color: var(--text-3); font-weight: 600; }
+.fine button { min-height: 44px; padding: 0 12px; border-radius: 999px; border: 0; background: transparent; font-weight: 700; font-size: 13px; color: var(--text); display: inline-flex; align-items: center; gap: 6px; }
+
+/* compact phones */
+@container (max-height: 700px) {
+  .content { padding-top: calc(var(--safe-t) + 104px); padding-bottom: calc(var(--safe-b) + 14px); }
+  .p-card .content, .p-end .content { gap: 10px; }
+  .vlist li { padding: 6px 11px; font-size: 13px; }
+  .set { min-height: 56px; padding: 6px 12px 6px 6px; }
+  .set .yt { width: 42px; height: 42px; }
+  .btn { min-height: 48px; }
+  .big-ring { --rs: 96px; }
+  .p-final .content { gap: 10px; }
+  .door { min-height: 64px; }
+}
+
+/* play state flash */
+.pp { position: absolute; left: 50%; top: 50%; width: 76px; height: 76px; margin: -38px 0 0 -38px; border-radius: 50%; display: grid; place-items: center; background: rgba(20, 8, 35, .55); color: #fff7f0; opacity: 0; transform: scale(.7); pointer-events: none; transition: opacity .25s, transform .35s var(--ease); }
+.pp svg.i { width: 30px; height: 30px; }
+.pp.show { opacity: 1; transform: none; }
+.paused-badge { position: absolute; left: 16px; top: calc(var(--safe-t) + 116px); display: none; align-items: center; gap: 6px; padding: 6px 11px; border-radius: 999px; background: rgba(20, 8, 35, .6); color: #fff7f0; font-size: 12px; font-weight: 700; pointer-events: none; }
+.panel.is-paused .paused-badge { display: inline-flex; }
+
+/* ---------- wide-screen rails ---------- */
+.rail { display: none; }
+.stepper { display: none; }
+@media (min-aspect-ratio: 3/4) and (min-height: 560px) {
+  .stepper { position: fixed; z-index: 20; bottom: calc(var(--edge) + 8px); left: calc(50% + var(--col-w) / 2 + 18px); display: flex; flex-direction: column; gap: 10px; }
+  .stepper button { width: 48px; height: 48px; border-radius: 50%; border: 1px solid var(--line); background: var(--glass); color: var(--text); display: grid; place-items: center; -webkit-backdrop-filter: blur(14px); backdrop-filter: blur(14px); transition: transform .16s var(--ease); }
+  .stepper button:active { transform: scale(.92); }
+  .stepper button[disabled] { opacity: .38; cursor: not-allowed; }
+}
+@media (min-width: 1100px) and (min-aspect-ratio: 3/4) and (min-height: 560px) {
+  .rail { display: flex; position: fixed; z-index: 10; flex-direction: column; width: var(--rail-w); }
+  .rail-l { left: 48px; top: 44px; bottom: 44px; gap: 26px; }
+  .rail-r { right: 48px; bottom: 44px; }
+  .chrome .book-chip { display: none; }
+}
+.id { display: flex; flex-direction: column; gap: 10px; transition: opacity .5s ease, transform .6s var(--ease); }
+html[data-at="top"] .id { opacity: 0; transform: translateY(-10px); }
+.id-mark { margin: 0; font-family: var(--display); font-weight: var(--wm-weight); letter-spacing: var(--wm-track); font-size: 52px; line-height: .9; }
+.id-bio { margin: 0; font-size: 15px; line-height: 1.5; color: var(--text-2); font-weight: 500; }
+.hl { display: flex; flex-direction: column; gap: 6px; margin-top: auto; }
+.hl-h { margin: 0 0 4px; font-size: 13px; font-weight: 700; color: var(--text-3); }
+.hl a { display: flex; align-items: center; gap: 14px; min-height: 64px; padding: 4px 14px 4px 4px; border-radius: 999px; text-decoration: none; color: var(--text); font-weight: 700; font-size: 15px; }
+.hl-ring { position: relative; width: 56px; height: 56px; border-radius: 50%; padding: 3px; flex: none; }
+.hl-ring::before { content: ""; position: absolute; inset: 0; border-radius: 50%; background: var(--line); }
+.hl a[aria-current="true"] .hl-ring::before { background: conic-gradient(from 0deg, var(--coral), var(--sand), var(--magenta), var(--coral)); animation: spin 3.2s linear infinite; }
+.hl-ring img { position: relative; width: 100%; height: 100%; border-radius: 50%; object-fit: cover; border: 3px solid var(--page); }
+.hl a[aria-current="true"] { background: color-mix(in srgb, var(--text) 8%, transparent); }
+.rail-hint { margin: 0; font-size: 13px; color: var(--text-3); font-weight: 600; }
+.rail-r { transition: opacity .45s ease, transform .55s var(--ease); }
+html[data-at="book"] .rail-r { opacity: 0; transform: translateY(16px); pointer-events: none; visibility: hidden; transition: opacity .45s ease, transform .55s var(--ease), visibility 0s .45s; }
+.bcard { display: flex; flex-direction: column; gap: 10px; padding: 18px; border-radius: 24px; background: var(--glass-strong); border: 1px solid var(--line); box-shadow: 0 24px 60px rgba(8, 2, 16, .35); -webkit-backdrop-filter: blur(18px); backdrop-filter: blur(18px); }
+.bcard h2 { margin: 0 0 2px; font-family: var(--display); font-weight: var(--d-weight); letter-spacing: var(--d-track); font-size: 28px; line-height: 1; }
+.bcard p { margin: 0 0 4px; font-size: 14px; color: var(--text-2); }
+.bcard .btn { min-height: 48px; font-size: 14px; padding: 0 10px; gap: 8px; white-space: nowrap; }
+.bcard .btn svg.i { width: 18px; height: 18px; }
+.bcard .mails { display: grid; gap: 8px; }
+.bcard .mails a { display: flex; align-items: center; justify-content: center; gap: 8px; min-height: 44px; border-radius: 14px; font-size: 13px; font-weight: 700; text-decoration: none; color: var(--text); border: 1px solid var(--line); }
+
+/* ---------- booking sheet ---------- */
+.sheet-wrap { position: fixed; inset: 0; z-index: 60; }
+.sheet-wrap[hidden] { display: none; }
+.sheet-scrim { position: absolute; inset: 0; background: rgba(12, 4, 22, .55); opacity: 0; transition: opacity .25s; }
+.sheet { position: absolute; left: 50%; bottom: var(--edge); width: var(--col-w); max-width: 100%; transform: translate(-50%, 104%); padding: 10px 16px calc(var(--safe-b) + 18px); border-radius: 26px 26px var(--r) var(--r); background: var(--glass-strong); border: 1px solid var(--line); border-bottom: 0; box-shadow: 0 -20px 60px rgba(8, 2, 16, .45); -webkit-backdrop-filter: blur(20px); backdrop-filter: blur(20px); transition: transform .38s var(--ease); display: flex; flex-direction: column; gap: 10px; }
+.sheet-wrap.open .sheet-scrim { opacity: 1; }
+.sheet-wrap.open .sheet { transform: translate(-50%, 0); }
+.grab { align-self: center; width: 40px; height: 5px; border-radius: 3px; background: var(--line); margin-bottom: 6px; }
+.sheet h2 { margin: 0; font-family: var(--display); font-weight: var(--d-weight); letter-spacing: var(--d-track); font-size: 30px; line-height: 1; }
+.sheet p { margin: 0 0 4px; color: var(--text-2); font-size: 15px; }
+.sheet .close { align-self: center; min-height: 44px; padding: 0 18px; border: 0; border-radius: 999px; background: transparent; font-weight: 700; font-size: 14px; color: var(--text-2); }
+
+/* reduced motion */
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation-duration: .01ms !important; animation-iteration-count: 1 !important; transition-duration: .01ms !important; }
+}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="ic-ig" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="5.5"/><circle cx="12" cy="12" r="4.2"/><circle cx="17.4" cy="6.6" r="1.1" fill="currentColor" stroke="none"/></symbol>
+  <symbol id="ic-dm" viewBox="0 0 24 24"><path d="M21.5 3.5 10.8 13.2"/><path d="M21.5 3.5 15 21l-4.2-7.8L3 9.2Z"/></symbol>
+  <symbol id="ic-yt" viewBox="0 0 24 24"><path d="M21.6 7.2a2.5 2.5 0 0 0-1.8-1.8C18.2 5 12 5 12 5s-6.2 0-7.8.4a2.5 2.5 0 0 0-1.8 1.8A26 26 0 0 0 2 12a26 26 0 0 0 .4 4.8 2.5 2.5 0 0 0 1.8 1.8C5.8 19 12 19 12 19s6.2 0 7.8-.4a2.5 2.5 0 0 0 1.8-1.8A26 26 0 0 0 22 12a26 26 0 0 0-.4-4.8ZM10 15V9l5.2 3Z" fill="currentColor" stroke="none"/></symbol>
+  <symbol id="ic-mail" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="3"/><path d="m4 7.5 8 5.5 8-5.5"/></symbol>
+  <symbol id="ic-out" viewBox="0 0 24 24"><path d="M7 17 17 7"/><path d="M8.5 7H17v8.5"/></symbol>
+  <symbol id="ic-up" viewBox="0 0 24 24"><path d="m6 15 6-6 6 6"/></symbol>
+  <symbol id="ic-down" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></symbol>
+  <symbol id="ic-left" viewBox="0 0 24 24"><path d="m15 6-6 6 6 6"/></symbol>
+  <symbol id="ic-right" viewBox="0 0 24 24"><path d="m9 6 6 6-6 6"/></symbol>
+  <symbol id="ic-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.5v2.2M12 19.3v2.2M4.6 4.6l1.6 1.6M17.8 17.8l1.6 1.6M2.5 12h2.2M19.3 12h2.2M4.6 19.4l1.6-1.6M17.8 6.2l1.6-1.6"/></symbol>
+  <symbol id="ic-moon" viewBox="0 0 24 24"><path d="M20.5 14.2A8.5 8.5 0 1 1 9.8 3.5a6.8 6.8 0 0 0 10.7 10.7Z"/></symbol>
+  <symbol id="ic-phones" viewBox="0 0 24 24"><path d="M4 15.5V12a8 8 0 0 1 16 0v3.5"/><rect x="2.8" y="14" width="4.6" height="7" rx="2"/><rect x="16.6" y="14" width="4.6" height="7" rx="2"/></symbol>
+  <symbol id="ic-drone" viewBox="0 0 24 24"><circle cx="5.5" cy="5.5" r="2.8"/><circle cx="18.5" cy="5.5" r="2.8"/><circle cx="5.5" cy="18.5" r="2.8"/><circle cx="18.5" cy="18.5" r="2.8"/><path d="m7.6 7.6 2.2 2.2M16.4 7.6l-2.2 2.2M7.6 16.4l2.2-2.2M16.4 16.4l-2.2-2.2"/><rect x="9.6" y="9.6" width="4.8" height="4.8" rx="1.4"/></symbol>
+  <symbol id="ic-play" viewBox="0 0 24 24"><path d="M8 5.5v13l10.5-6.5Z" fill="currentColor"/></symbol>
+  <symbol id="ic-pause" viewBox="0 0 24 24"><path d="M8 5.5v13M16 5.5v13" stroke-width="3"/></symbol>
+  <symbol id="ic-top" viewBox="0 0 24 24"><path d="M12 19V6"/><path d="m6 11 6-6 6 6"/></symbol>
+</svg>
+
+<div class="backdrop" aria-hidden="true">
+  <div class="bd"></div><div class="bd"></div>
+  <canvas class="bd-live" width="48" height="30"></canvas>
+  <div class="bd-grade"></div>
+  <div class="bd-grain"></div>
+</div>
+
+<header class="chrome">
+  <nav class="tabs" aria-label="Sections">
+    <button class="tab tap" type="button" data-go="top" aria-current="true"><span class="segs" aria-hidden="true"></span><span class="tab-l">Start</span></button>
+    <button class="tab tap" type="button" data-go="dj" aria-current="false"><span class="segs" aria-hidden="true"></span><span class="tab-l">DJ</span></button>
+    <button class="tab tap" type="button" data-go="drone" aria-current="false"><span class="segs" aria-hidden="true"></span><span class="tab-l">Drone</span></button>
+    <button class="tab tap" type="button" data-go="book" aria-current="false"><span class="segs" aria-hidden="true"></span><span class="tab-l">Book</span></button>
+  </nav>
+  <div class="who-row">
+    <a class="who tap" href="#top" data-go="top" aria-label="Anshul, back to the start">
+      <span class="ring"><img src="media/dj-gearbox-6191.webp" alt="" width="34" height="34"></span>
+      <span class="who-n">Anshul</span><span class="who-s" data-sec-label>Bangkok</span>
+    </a>
+    <div class="ctrls">
+      <button class="ibtn tap theme-btn" type="button" data-theme-toggle aria-label="Switch to light theme"><svg class="i sun"><use href="#ic-sun"/></svg><svg class="i moon"><use href="#ic-moon"/></svg></button>
+      <button class="book-chip tap" type="button" data-book-open aria-haspopup="dialog"><span class="dot" aria-hidden="true"></span>Book</button>
+    </div>
+  </div>
+</header>
+
+<aside class="rail rail-l" aria-label="Sections">
+  <div class="id">
+    <p class="id-mark">ANSHUL</p>
+    <p class="id-bio">House DJ · live guitar<br>Drone · 360 video<br>Bangkok · from Los Angeles</p>
+  </div>
+  <nav class="hl" aria-label="Jump to a section">
+    <p class="hl-h">Highlights</p>
+    <a class="tap" href="#top" data-go="top" aria-current="true"><span class="hl-ring"><img src="media/hero-5-dj-fireworks.webp" alt="" style="object-position:50% 30%"></span>Start</a>
+    <a class="tap" href="#dj" data-go="dj" aria-current="false"><span class="hl-ring"><img src="media/dj-gearbox-6191.webp" alt="" style="object-position:40% 12%"></span>DJ</a>
+    <a class="tap" href="#drone" data-go="drone" aria-current="false"><span class="hl-ring"><img src="media/01-fireworks.webp" alt="" style="object-position:50% 25%"></span>Drone</a>
+    <a class="tap" href="#book" data-go="book" aria-current="false"><span class="hl-ring"><img src="media/dj-gearbox-6184.webp" alt="" style="object-position:44% 16%"></span>Book</a>
+  </nav>
+  <p class="rail-hint">Scroll, click a highlight, or press the arrow keys.</p>
+</aside>
+
+<aside class="rail rail-r" aria-label="Book Anshul">
+  <div class="bcard">
+    <h2>Book Anshul</h2>
+    <p>DJ nights and drone shoots.</p>
+    <a class="btn btn-1 tap" href="https://ig.me/m/anshulvm"><svg class="i"><use href="#ic-dm"/></svg>Message me on Instagram</a>
+    <div class="mails">
+      <a class="tap" href="mailto:book@anshulvm.com?subject=DJ%20booking"><svg class="i"><use href="#ic-mail"/></svg>Email about a DJ booking</a>
+      <a class="tap" href="mailto:book@anshulvm.com?subject=Drone%20shoot"><svg class="i"><use href="#ic-mail"/></svg>Email about a drone shoot</a>
+    </div>
+  </div>
+</aside>
+
+<div class="stepper">
+  <button class="tap" type="button" data-prev aria-label="Previous panel"><svg class="i"><use href="#ic-up"/></svg></button>
+  <button class="tap" type="button" data-next aria-label="Next panel"><svg class="i"><use href="#ic-down"/></svg></button>
+</div>
+
+<main>
+  <!-- 1. First screen -->
+  <section class="sec" data-step="top" id="top" aria-label="Anshul">
+    <article class="panel p-hero p-video" data-label="Bangkok" data-bg="media/hero-5-dj-fireworks.webp">
+      <div class="stage">
+        <div class="fill">
+          <video class="media" autoplay muted playsinline loop preload="metadata" poster="media/hero-5-dj-fireworks.webp" aria-hidden="true" disablepictureinpicture>
+            <source src="media/hero-5-dj-fireworks-720.mp4" type="video/mp4" media="(max-width: 700px)">
+            <source src="media/hero-5-dj-fireworks-720.webm" type="video/webm" media="(max-width: 700px)">
+            <source src="media/hero-5-dj-fireworks-1080.mp4" type="video/mp4">
+            <source src="media/hero-5-dj-fireworks-1080.webm" type="video/webm">
+          </video>
+        </div>
+        <div class="scrim"></div>
+        <div class="content">
+          <div class="foot">
+            <h1 class="wordmark" data-fit><span class="pl">ANSHUL</span></h1>
+            <p class="bio"><span class="pl">House DJ · live guitar</span><span class="pl">Drone · 360 video</span><span class="pl loc">Bangkok · from Los Angeles</span></p>
+            <div class="doors">
+              <a class="btn btn-1 door tap" href="#dj" data-go="dj"><svg class="i"><use href="#ic-phones"/></svg>Book me to DJ</a>
+              <a class="btn btn-1 door tap" href="#drone" data-go="drone"><svg class="i"><use href="#ic-drone"/></svg>Hire me for drone</a>
+            </div>
+            <p class="hint"><svg class="i"><use href="#ic-down"/></svg><span class="pl h-narrow">Swipe up, or tap the sides</span><span class="pl h-wide">Scroll, or press the arrow keys</span></p>
+          </div>
+        </div>
+        <div class="pp" aria-hidden="true"></div>
+        <span class="paused-badge"><svg class="i" style="width:14px;height:14px"><use href="#ic-pause"/></svg>Paused</span>
+      </div>
+      <div class="dim"></div>
+    </article>
+  </section>
+
+  <!-- 2. DJ -->
+  <section class="sec" data-step="dj" id="dj" aria-label="DJ">
+    <article class="panel p-video" data-label="DJ" data-bg="media/07-dj-gearbox.webp">
+      <div class="stage">
+        <div class="fill">
+          <video class="media" muted playsinline loop preload="metadata" poster="media/07-dj-gearbox.webp" aria-hidden="true" disablepictureinpicture>
+            <source src="media/07-dj-gearbox.mp4" type="video/mp4">
+            <source src="media/07-dj-gearbox.webm" type="video/webm">
+          </video>
+        </div>
+        <div class="scrim"></div>
+        <div class="content">
+          <div class="foot">
+            <h2 class="cap" data-words><span class="pl">House DJ in Bangkok.</span></h2>
+            <p class="sub" data-words><span class="pl">Live guitar over the mix.</span></p>
+            <p class="meta"><span class="pl">At the decks, Gearbox Bangkok</span></p>
+          </div>
+        </div>
+        <div class="pp" aria-hidden="true"></div>
+        <span class="paused-badge"><svg class="i" style="width:14px;height:14px"><use href="#ic-pause"/></svg>Paused</span>
+      </div>
+      <div class="dim"></div>
+    </article>
+
+    <article class="panel p-photos" data-label="DJ" data-bg="media/dj-gearbox-6191.webp">
+      <div class="stage">
+        <div class="fill"><img class="media blur" src="media/dj-gearbox-6191.webp" alt="" loading="lazy"><div class="tint"></div></div>
+        <div class="content">
+          <div class="post">
+            <div class="car" tabindex="0" role="region" aria-label="Photos from Gearbox, Bangkok. Use the left and right arrow keys." aria-roledescription="carousel">
+              <figure class="slide on"><img src="media/dj-gearbox-6191.webp" alt="Anshul at Gearbox, Bangkok, looking into the distance, headphones round his neck" loading="lazy" width="1080" height="1440"></figure>
+              <figure class="slide"><img src="media/dj-gearbox-6174.webp" alt="At the decks, red party light, mushroom-print shirt" loading="lazy" width="1080" height="1440"></figure>
+              <figure class="slide"><img src="media/dj-gearbox-6175.webp" alt="At the decks, red party light, mushroom-print shirt" loading="lazy" width="1080" height="1440"></figure>
+              <figure class="slide"><img src="media/dj-gearbox-6176.webp" alt="At the decks, red party light, mushroom-print shirt" loading="lazy" width="1080" height="1440"></figure>
+              <figure class="slide"><img src="media/dj-gearbox-6178.webp" alt="At the decks, red party light, mushroom-print shirt" loading="lazy" width="1080" height="1440"></figure>
+              <figure class="slide"><img src="media/dj-gearbox-6180.webp" alt="At the decks, red party light, mushroom-print shirt" loading="lazy" width="1080" height="1440"></figure>
+              <figure class="slide"><img src="media/dj-gearbox-6181.webp" alt="At the decks, red party light, mushroom-print shirt" loading="lazy" width="1080" height="1440"></figure>
+              <figure class="slide"><img src="media/dj-gearbox-6182.webp" alt="At the decks, red party light, mushroom-print shirt" loading="lazy" width="1080" height="1440"></figure>
+              <figure class="slide"><img src="media/dj-gearbox-6188.webp" alt="At the decks, red party light, mushroom-print shirt" loading="lazy" width="1080" height="1440"></figure>
+              <figure class="slide"><img src="media/dj-gearbox-6184.webp" alt="Waving and grinning at the decks" loading="lazy" width="1080" height="1440"></figure>
+              <figure class="slide"><img src="media/dj-gearbox-6173.webp" alt="Motion blur at the decks" loading="lazy" width="1080" height="1440"></figure>
+            </div>
+            <span class="count" aria-live="polite">1 of 11</span>
+            <button class="car-btn prev tap" type="button" aria-label="Previous photo"><svg class="i"><use href="#ic-left"/></svg></button>
+            <button class="car-btn next tap" type="button" aria-label="Next photo"><svg class="i"><use href="#ic-right"/></svg></button>
+          </div>
+          <div class="dots" aria-hidden="true"></div>
+          <div class="cap-wrap">
+            <h2 class="cap s" data-words>Gearbox, Bangkok. November 2026.</h2>
+            <p class="meta">Tap the photo for the next one.</p>
+          </div>
+        </div>
+      </div>
+      <div class="dim"></div>
+    </article>
+
+    <article class="panel p-card p-dj-book" data-label="DJ" data-bg="media/dj-gearbox-6174.webp">
+      <div class="stage">
+        <div class="fill"><img class="media blur" src="media/dj-gearbox-6174.webp" alt="" loading="lazy"><div class="tint"></div></div>
+        <div class="content">
+          <h2 class="cap m" data-words>Played at</h2>
+          <ul class="venues">
+            <li><h3>Bangkok</h3>
+              <ul class="vlist">
+                <li style="--i:0">Clutch</li><li style="--i:1">Gearbox</li><li style="--i:2">Noise House</li><li style="--i:3">Bang Flora</li>
+              </ul>
+            </li>
+            <li><h3>Los Angeles</h3>
+              <ul class="vlist">
+                <li style="--i:5">Beach Please parties</li><li style="--i:6">Dockweiler Beach</li>
+              </ul>
+            </li>
+          </ul>
+          <a class="set tap" href="https://www.youtube.com/watch?v=ICFhUrph5l0" target="_blank" rel="noopener">
+            <span class="yt"><svg class="i"><use href="#ic-yt"/></svg></span>
+            <span><b>DJ Set @ Home</b><span>9 Apr 2026, watch on YouTube</span></span>
+            <svg class="i go"><use href="#ic-out"/></svg>
+          </a>
+          <p class="book-h">Book me to DJ</p>
+          <div class="btns">
+            <a class="btn btn-1 tap" href="https://ig.me/m/anshulvm"><svg class="i"><use href="#ic-dm"/></svg>Message me on Instagram</a>
+            <a class="btn btn-2 tap" href="mailto:book@anshulvm.com?subject=DJ%20booking"><svg class="i"><use href="#ic-mail"/></svg>Email me</a>
+          </div>
+          <a class="cross tap" href="#drone" data-go="drone"><svg class="i"><use href="#ic-drone"/></svg>See the drone work</a>
+        </div>
+      </div>
+      <div class="dim"></div>
+    </article>
+  </section>
+
+  <!-- 3. Drone -->
+  <section class="sec" data-step="drone" id="drone" aria-label="Drone">
+    <article class="panel p-video" data-label="Drone" data-bg="media/01-fireworks.webp">
+      <div class="stage">
+        <div class="fill">
+          <video class="media" muted playsinline loop preload="metadata" poster="media/01-fireworks.webp" aria-hidden="true" disablepictureinpicture>
+            <source src="media/01-fireworks.mp4" type="video/mp4">
+            <source src="media/01-fireworks.webm" type="video/webm">
+          </video>
+        </div>
+        <div class="scrim"></div>
+        <div class="content">
+          <p class="sticker line" data-words>Drone, hyperlapse and 360 video.</p>
+          <div class="foot">
+            <h2 class="cap" data-words><span class="pl">Into the bloom</span></h2>
+            <p class="sub"><span class="pl">Pattaya fireworks, Thailand</span></p>
+            <div class="watch">
+              <a class="chip-link tap" href="https://www.instagram.com/reel/DgXkeWCBUZP/" target="_blank" rel="noopener"><svg class="i"><use href="#ic-ig"/></svg>Watch on Instagram</a>
+              <a class="chip-link tap" href="https://www.youtube.com/watch?v=tf5Qn1HoPcg" target="_blank" rel="noopener"><svg class="i"><use href="#ic-yt"/></svg>Watch on YouTube</a>
+            </div>
+          </div>
+        </div>
+        <div class="pp" aria-hidden="true"></div>
+        <span class="paused-badge"><svg class="i" style="width:14px;height:14px"><use href="#ic-pause"/></svg>Paused</span>
+      </div>
+      <div class="dim"></div>
+    </article>
+
+    <article class="panel p-wide" data-label="Drone" data-bg="media/02-thank-you.webp">
+      <div class="stage">
+        <div class="fill"><img class="media blur" src="media/02-thank-you.webp" alt="" loading="lazy"><div class="tint"></div></div>
+        <div class="content">
+          <div class="wide">
+            <video muted playsinline loop preload="metadata" poster="media/02-thank-you.webp" aria-hidden="true" disablepictureinpicture>
+              <source src="media/02-thank-you.mp4" type="video/mp4">
+              <source src="media/02-thank-you.webm" type="video/webm">
+            </video>
+            <div class="pp" aria-hidden="true"></div>
+          </div>
+          <div class="wide-cap">
+            <h2 class="cap m" data-words>A journey thru space and time</h2>
+            <p class="sub">Thai islands</p>
+            <div class="watch">
+              <a class="chip-link tap" href="https://www.youtube.com/watch?v=hb0BDbr0q9g" target="_blank" rel="noopener"><svg class="i"><use href="#ic-yt"/></svg>Watch on YouTube</a>
+              <a class="chip-link tap" href="https://www.instagram.com/reel/DgJ0mqzBaJi/" target="_blank" rel="noopener"><svg class="i"><use href="#ic-ig"/></svg>Watch on Instagram</a>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="dim"></div>
+    </article>
+
+    <article class="panel p-wide" data-label="Drone" data-bg="media/03-jeep.webp">
+      <div class="stage">
+        <div class="fill"><img class="media blur" src="media/03-jeep.webp" alt="" loading="lazy"><div class="tint"></div></div>
+        <div class="content">
+          <div class="wide">
+            <video muted playsinline loop preload="metadata" poster="media/03-jeep.webp" aria-hidden="true" disablepictureinpicture>
+              <source src="media/03-jeep.mp4" type="video/mp4">
+              <source src="media/03-jeep.webm" type="video/webm">
+            </video>
+            <div class="pp" aria-hidden="true"></div>
+          </div>
+          <div class="wide-cap">
+            <h2 class="cap m" data-words>Jeep drive</h2>
+            <p class="sub">California</p>
+            <div class="watch">
+              <a class="chip-link tap" href="https://www.instagram.com/tv/CSLhFFeD6gB/" target="_blank" rel="noopener"><svg class="i"><use href="#ic-ig"/></svg>Watch on Instagram</a>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="dim"></div>
+    </article>
+
+    <article class="panel p-wide" data-label="Drone" data-bg="media/04-hyperlapse-la.webp">
+      <div class="stage">
+        <div class="fill"><img class="media blur" src="media/04-hyperlapse-la.webp" alt="" loading="lazy"><div class="tint"></div></div>
+        <div class="content">
+          <div class="wide">
+            <video muted playsinline loop preload="metadata" poster="media/04-hyperlapse-la.webp" aria-hidden="true" disablepictureinpicture>
+              <source src="media/04-hyperlapse-la.mp4" type="video/mp4">
+              <source src="media/04-hyperlapse-la.webm" type="video/webm">
+            </video>
+            <div class="pp" aria-hidden="true"></div>
+          </div>
+          <div class="wide-cap">
+            <div class="wide-top"><span class="sticker">Hyperlapses <span class="n">1 of 3</span></span></div>
+            <h2 class="cap m" data-words>LA hyperlapse</h2>
+            <p class="sub">Los Angeles</p>
+            <div class="watch">
+              <a class="chip-link tap" href="https://www.instagram.com/reel/DdCO1qnxqdT/" target="_blank" rel="noopener"><svg class="i"><use href="#ic-ig"/></svg>Watch on Instagram</a>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="dim"></div>
+    </article>
+
+    <article class="panel p-wide" data-label="Drone" data-bg="media/05-hyperlapse-atlanta.webp">
+      <div class="stage">
+        <div class="fill"><img class="media blur" src="media/05-hyperlapse-atlanta.webp" alt="" loading="lazy"><div class="tint"></div></div>
+        <div class="content">
+          <div class="wide">
+            <video muted playsinline loop preload="metadata" poster="media/05-hyperlapse-atlanta.webp" aria-hidden="true" disablepictureinpicture>
+              <source src="media/05-hyperlapse-atlanta.mp4" type="video/mp4">
+              <source src="media/05-hyperlapse-atlanta.webm" type="video/webm">
+            </video>
+            <div class="pp" aria-hidden="true"></div>
+          </div>
+          <div class="wide-cap">
+            <div class="wide-top"><span class="sticker">Hyperlapses <span class="n">2 of 3</span></span></div>
+            <h2 class="cap m" data-words>Atlantic Hyperscape</h2>
+            <p class="sub">Atlanta</p>
+            <div class="watch">
+              <a class="chip-link tap" href="https://www.instagram.com/reel/Cwk1OvCN3uU/" target="_blank" rel="noopener"><svg class="i"><use href="#ic-ig"/></svg>Watch on Instagram</a>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="dim"></div>
+    </article>
+
+    <article class="panel p-wide" data-label="Drone" data-bg="media/06-hyperlapse-saigon.webp">
+      <div class="stage">
+        <div class="fill"><img class="media blur" src="media/06-hyperlapse-saigon.webp" alt="" loading="lazy"><div class="tint"></div></div>
+        <div class="content">
+          <div class="wide">
+            <video muted playsinline loop preload="metadata" poster="media/06-hyperlapse-saigon.webp" aria-hidden="true" disablepictureinpicture>
+              <source src="media/06-hyperlapse-saigon.mp4" type="video/mp4">
+              <source src="media/06-hyperlapse-saigon.webm" type="video/webm">
+            </video>
+            <div class="pp" aria-hidden="true"></div>
+          </div>
+          <div class="wide-cap">
+            <div class="wide-top"><span class="sticker">Hyperlapses <span class="n">3 of 3</span></span></div>
+            <h2 class="cap m" data-words>Ba Son Bridge</h2>
+            <p class="sub">Saigon, Vietnam</p>
+            <div class="watch">
+              <a class="chip-link tap" href="https://www.youtube.com/watch?v=H1SJ6wfgqF8" target="_blank" rel="noopener"><svg class="i"><use href="#ic-yt"/></svg>Watch on YouTube</a>
+              <a class="chip-link tap" href="https://www.instagram.com/reel/DgO4PkwN707/" target="_blank" rel="noopener"><svg class="i"><use href="#ic-ig"/></svg>Watch on Instagram</a>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="dim"></div>
+    </article>
+
+    <article class="panel p-end p-video" data-label="Drone" data-bg="media/hero-4-jeep.webp">
+      <div class="stage">
+        <div class="fill">
+          <video class="media" muted playsinline loop preload="metadata" poster="media/hero-4-jeep.webp" aria-hidden="true" disablepictureinpicture>
+            <source src="media/hero-4-jeep.mp4" type="video/mp4">
+            <source src="media/hero-4-jeep.webm" type="video/webm">
+          </video>
+          <div class="tint"></div>
+        </div>
+        <div class="content">
+          <h2 class="cap lead" data-words>Hire me for drone</h2>
+          <p class="sub">Drone, hyperlapse and 360 video.</p>
+          <div class="btns">
+            <a class="btn btn-1 tap" href="https://ig.me/m/anshulvm"><svg class="i"><use href="#ic-dm"/></svg>Message me on Instagram</a>
+            <a class="btn btn-2 tap" href="mailto:book@anshulvm.com?subject=Drone%20shoot"><svg class="i"><use href="#ic-mail"/></svg>Email me</a>
+          </div>
+          <a class="cross tap" href="#dj" data-go="dj"><svg class="i"><use href="#ic-phones"/></svg>See me DJ</a>
+        </div>
+        <div class="pp" aria-hidden="true"></div>
+      </div>
+      <div class="dim"></div>
+    </article>
+  </section>
+
+  <!-- 4. Book + follow -->
+  <section class="sec" data-step="book" id="book" aria-label="Book and follow">
+    <article class="panel p-card p-final" data-label="Book" data-bg="media/dj-gearbox-6184.webp">
+      <div class="stage">
+        <div class="fill"></div>
+        <div class="content">
+          <span class="big-ring"><img src="media/dj-gearbox-6184.webp" alt="Anshul waving and grinning at the decks" loading="lazy"></span>
+          <p class="fin-name">ANSHUL</p>
+          <p class="fin-handle">@anshulvm</p>
+          <h2 class="cap" data-words>Book a night or a shoot.</h2>
+          <div class="btns">
+            <a class="btn btn-1 tap" href="https://ig.me/m/anshulvm"><svg class="i"><use href="#ic-dm"/></svg>Message me on Instagram</a>
+            <a class="btn btn-2 tap" href="mailto:book@anshulvm.com"><svg class="i"><use href="#ic-mail"/></svg>Email book@anshulvm.com</a>
+          </div>
+          <div class="follow">
+            <a class="tap" href="https://www.instagram.com/anshulvm/" target="_blank" rel="noopener"><svg class="i"><use href="#ic-ig"/></svg><span><b>Follow on Instagram</b><span>@anshulvm</span></span></a>
+            <a class="tap" href="https://www.youtube.com/@shootdaj" target="_blank" rel="noopener"><svg class="i"><use href="#ic-yt"/></svg><span><b>Follow on YouTube</b><span>@shootdaj</span></span></a>
+          </div>
+          <div class="fine"><span>anshulvm.com · Bangkok · from Los Angeles</span><button class="tap" type="button" data-go="top"><svg class="i" style="width:16px;height:16px"><use href="#ic-top"/></svg>Back to the start</button></div>
+        </div>
+      </div>
+      <div class="dim"></div>
+    </article>
+  </section>
+</main>
+
+<div class="sheet-wrap" data-sheet hidden>
+  <div class="sheet-scrim" data-sheet-close></div>
+  <div class="sheet" role="dialog" aria-modal="true" aria-labelledby="sheet-title">
+    <span class="grab" aria-hidden="true"></span>
+    <h2 id="sheet-title">Book Anshul</h2>
+    <p>DJ nights and drone shoots. Message me or send an email.</p>
+    <a class="btn btn-1 tap" href="https://ig.me/m/anshulvm"><svg class="i"><use href="#ic-dm"/></svg>Message me on Instagram</a>
+    <a class="btn btn-2 tap" href="mailto:book@anshulvm.com?subject=DJ%20booking"><svg class="i"><use href="#ic-mail"/></svg>Email about a DJ booking</a>
+    <a class="btn btn-2 tap" href="mailto:book@anshulvm.com?subject=Drone%20shoot"><svg class="i"><use href="#ic-mail"/></svg>Email about a drone shoot</a>
+    <button class="close tap" type="button" data-sheet-close>Close</button>
+  </div>
+</div>
+
+<script>
+(() => {
+  const $ = (s, r = document) => r.querySelector(s);
+  const $$ = (s, r = document) => Array.from(r.querySelectorAll(s));
+  const root = document.documentElement;
+  const calm = root.classList.contains('calm');
+  const KEY_THEME = 'anshulvm-v2-d5-theme';
+  const colMQ = matchMedia('(min-aspect-ratio: 3/4) and (min-height: 560px)');
+  const panels = $$('.panel');
+  const sections = $$('[data-step]');
+  const tabs = $$('.tab');
+  const secLabel = $('[data-sec-label]');
+  let cur = -1, playT = 0;
+
+  const safePlay = v => { const p = v.play(); if (p && p.catch) p.catch(() => {}); };
+
+  /* words, so captions can type in */
+  $$('[data-words]').forEach(el => {
+    let i = 0;
+    const walk = node => Array.from(node.childNodes).forEach(n => {
+      if (n.nodeType === 3) {
+        const frag = document.createDocumentFragment();
+        n.textContent.split(/(\s+)/).forEach(part => {
+          if (!part) return;
+          if (/^\s+$/.test(part)) { frag.append(part); return; }
+          const s = document.createElement('span'); s.className = 'w'; s.style.setProperty('--i', i++); s.textContent = part; frag.append(s);
+        });
+        n.replaceWith(frag);
+      } else if (n.nodeType === 1) walk(n);
+    });
+    walk(el);
+  });
+
+  /* story bars: one segment per panel, grouped by section */
+  sections.forEach((sec, si) => {
+    const segs = tabs[si].querySelector('.segs');
+    $$('.panel', sec).forEach(p => {
+      const s = document.createElement('span'); s.className = 'seg';
+      const f = document.createElement('span'); s.append(f); segs.append(s);
+      p._seg = f;
+    });
+  });
+  panels.forEach((p, i) => { p._i = i; p._videos = $$('video', p); p._sec = p.closest('[data-step]'); });
+
+  if (calm) $$('video[autoplay]').forEach(v => { v.removeAttribute('autoplay'); v.pause(); });
+
+  /* backdrop */
+  const bds = $$('.bd'); let bdFlip = 0;
+  const live = $('.bd-live'); const lctx = live.getContext('2d', { alpha: false });
+  function sizeLive() { live.width = 48; live.height = Math.max(16, Math.round(48 * innerHeight / Math.max(1, innerWidth))); }
+  sizeLive();
+  function setBackdrop(url) {
+    if (!url) return;
+    const on = bds[bdFlip], next = bds[1 - bdFlip];
+    if (on._url === url && on.classList.contains('on')) return;
+    next.style.backgroundImage = 'url("' + url + '")'; next._url = url;
+    next.classList.add('on'); on.classList.remove('on'); bdFlip = 1 - bdFlip;
+    live.classList.remove('on'); live._ready = false;
+  }
+  let liveTick = 0;
+  function drawLive() {
+    if (!colMQ.matches || calm) return;
+    if ((liveTick++ & 1) === 1) return;
+    const p = panels[cur]; const v = p && p._videos[0];
+    if (!v || v.paused || v.readyState < 2 || !v.videoWidth) return;
+    const cw = live.width, ch = live.height, s = Math.max(cw / v.videoWidth, ch / v.videoHeight);
+    const w = v.videoWidth * s, h = v.videoHeight * s;
+    try { lctx.drawImage(v, (cw - w) / 2, (ch - h) / 2, w, h); } catch (e) { return; }
+    if (!live._ready && v.currentTime > .15) { live._ready = true; live.classList.add('on'); }
+  }
+
+  /* the current panel */
+  function setCurrent(i) {
+    if (i === cur || !panels[i]) return;
+    const prev = panels[cur]; cur = i; const p = panels[i];
+    if (prev) { prev.classList.remove('is-current', 'is-paused'); }
+    p.classList.add('is-current'); p._start = performance.now(); p._userPaused = false;
+    const sec = p._sec;
+    sections.forEach(s => s.classList.toggle('is-active', s === sec));
+    const step = sec.dataset.step;
+    tabs.forEach(t => t.setAttribute('aria-current', t.dataset.go === step ? 'true' : 'false'));
+    $$('.hl a').forEach(a => a.setAttribute('aria-current', a.dataset.go === step ? 'true' : 'false'));
+    root.dataset.at = step;
+    if (secLabel) secLabel.textContent = p.dataset.label || '';
+    panels.forEach((q, k) => { if (k !== i) q._seg.style.transform = 'scaleX(' + (k < i ? 1 : 0) + ')'; });
+    panels.forEach((q, k) => q._videos.forEach(v => { if (k !== i && !v.paused) v.pause(); }));
+    clearTimeout(playT);
+    playT = setTimeout(() => { if (cur === i && !calm && !p._userPaused) p._videos.forEach(safePlay); }, prev ? 140 : 0);
+    [i + 1, i - 1].forEach(k => panels[k] && panels[k]._videos.forEach(v => { if (v.preload !== 'auto') v.preload = 'auto'; }));
+    setBackdrop(p.classList.contains('p-photos') ? carSrc() : p.dataset.bg);
+    $$('.stepper [data-prev]').forEach(b => b.disabled = i === 0);
+    $$('.stepper [data-next]').forEach(b => b.disabled = i === panels.length - 1);
+    if (p.classList.contains('p-photos')) { carT0 = performance.now(); }
+  }
+
+  /* the panel nearest the middle of the screen is current (scroll-driven, so it also works inside the room's iframe) */
+  setCurrent(0);
+
+  function go(i) {
+    i = Math.max(0, Math.min(panels.length - 1, i));
+    panels[i].scrollIntoView({ behavior: calm ? 'auto' : 'smooth', block: 'center' });
+  }
+  function goSection(id) { const s = $('[data-step="' + id + '"]'); if (s) go($('.panel', s)._i); }
+
+  /* slight zoom and dim as panels leave the centre */
+  let sRaf = 0;
+  function onScroll() {
+    if (sRaf) return;
+    sRaf = requestAnimationFrame(() => {
+      sRaf = 0;
+      const c = innerHeight / 2;
+      let best = cur, bestD = Infinity;
+      panels.forEach(p => {
+        const r = p.getBoundingClientRect();
+        const off = Math.abs(r.top + r.height / 2 - c);
+        if (off < bestD) { bestD = off; best = p._i; }
+        if (r.bottom < -innerHeight || r.top > innerHeight * 2) return;
+        const d = Math.min(1, off / r.height);
+        p.style.setProperty('--z', calm ? 1 : (1 - d * .075).toFixed(4));
+        p.style.setProperty('--dim', (d * .55).toFixed(3));
+      });
+      if (best !== cur) setCurrent(best);
+    });
+  }
+  addEventListener('scroll', onScroll, { passive: true });
+  addEventListener('resize', () => { sizeLive(); onScroll(); fit(); });
+  onScroll();
+
+  /* photos carousel */
+  const car = $('.car'); const slides = $$('.slide', car); const dots = $('.dots'); const count = $('.count');
+  const CAR_MS = 3200; let ci = 0, carT0 = performance.now(), carHeld = false;
+  slides.forEach(() => dots.append(document.createElement('span')));
+  function carSrc() { return slides[ci].querySelector('img').getAttribute('src'); }
+  function carMark() {
+    slides.forEach((s, k) => s.classList.toggle('on', k === ci));
+    Array.from(dots.children).forEach((d, k) => d.classList.toggle('on', k === ci));
+    count.textContent = (ci + 1) + ' of ' + slides.length;
+    if (panels[cur] && panels[cur].classList.contains('p-photos')) setBackdrop(carSrc());
+  }
+  function carGo(k) {
+    k = (k + slides.length) % slides.length;
+    car.scrollTo({ left: k * car.clientWidth, behavior: calm ? 'auto' : 'smooth' });
+    if (k !== ci) { ci = k; carMark(); }
+    carT0 = performance.now();
+  }
+  car.addEventListener('scroll', () => {
+    const k = Math.round(car.scrollLeft / Math.max(1, car.clientWidth));
+    if (k !== ci && k >= 0 && k < slides.length) { ci = k; carMark(); carT0 = performance.now(); }
+  }, { passive: true });
+  car.addEventListener('click', e => {
+    const r = car.getBoundingClientRect();
+    carHeld = true; carGo(ci + ((e.clientX - r.left) / r.width < .35 ? -1 : 1));
+  });
+  car.addEventListener('keydown', e => {
+    if (e.key === 'ArrowLeft') { e.preventDefault(); carHeld = true; carGo(ci - 1); }
+    if (e.key === 'ArrowRight') { e.preventDefault(); carHeld = true; carGo(ci + 1); }
+  });
+  car.addEventListener('pointerdown', () => { carHeld = true; }, { passive: true });
+  $('.car-btn.prev').addEventListener('click', () => { carHeld = true; carGo(ci - 1); });
+  $('.car-btn.next').addEventListener('click', () => { carHeld = true; carGo(ci + 1); });
+  carMark();
+
+  /* progress bars fill while the current panel's loop plays */
+  function tick(now) {
+    const p = panels[cur];
+    if (p) {
+      let f;
+      const v = p._videos[0];
+      if (p.classList.contains('p-photos')) {
+        const t = Math.min(1, (now - carT0) / CAR_MS);
+        if (!carHeld && !calm && t >= 1 && ci < slides.length - 1) carGo(ci + 1);
+        f = (ci + (carHeld || calm ? 1 : t)) / slides.length;
+      } else if (v && v.duration && (!v.paused || p._userPaused)) f = v.currentTime / v.duration;
+      else f = Math.min(1, (now - p._start) / 6000);
+      p._seg.style.transform = 'scaleX(' + Math.max(0, Math.min(1, f)).toFixed(4) + ')';
+    }
+    drawLive();
+    requestAnimationFrame(tick);
+  }
+  requestAnimationFrame(tick);
+
+  /* taps: sides move on touch, the middle plays or pauses */
+  let lastPointer = 'mouse';
+  addEventListener('pointerdown', e => { lastPointer = e.pointerType || 'mouse'; }, { passive: true, capture: true });
+  function flash(p, playing) {
+    const pp = p.querySelector('.pp'); if (!pp) return;
+    pp.innerHTML = '<svg class="i"><use href="#ic-' + (playing ? 'play' : 'pause') + '"/></svg>';
+    pp.classList.add('show'); clearTimeout(pp._t); pp._t = setTimeout(() => pp.classList.remove('show'), 650);
+  }
+  function togglePlay(p) {
+    const v = p._videos[0]; if (!v) return false;
+    if (v.paused) { safePlay(v); p._userPaused = false; p.classList.remove('is-paused'); flash(p, true); }
+    else { v.pause(); p._userPaused = true; p.classList.add('is-paused'); flash(p, false); }
+    return true;
+  }
+  $('main').addEventListener('click', e => {
+    if (e.target.closest('a, button, .car')) return;
+    const p = e.target.closest('.panel'); if (!p) return;
+    if (p._i !== cur) { go(p._i); return; }
+    const r = p.getBoundingClientRect(); const x = (e.clientX - r.left) / r.width;
+    if (lastPointer !== 'mouse') {
+      if (x < .3) { go(cur - 1); return; }
+      if (x > .7) { go(cur + 1); return; }
+    }
+    if (!togglePlay(p) && lastPointer !== 'mouse') go(cur + 1);
+  });
+
+  /* section jumps */
+  document.addEventListener('click', e => {
+    const a = e.target.closest('[data-go]'); if (!a) return;
+    e.preventDefault(); closeSheet(); goSection(a.dataset.go);
+  });
+  $('[data-prev]').addEventListener('click', () => go(cur - 1));
+  $('[data-next]').addEventListener('click', () => go(cur + 1));
+
+  /* keyboard */
+  document.addEventListener('keydown', e => {
+    if (e.defaultPrevented || e.metaKey || e.ctrlKey || e.altKey) return;
+    if (sheetOpen()) { if (e.key === 'Escape') closeSheet(); return; }
+    const k = e.key;
+    if (['ArrowDown', 'ArrowRight', 'PageDown'].includes(k)) { e.preventDefault(); go(cur + 1); }
+    else if (['ArrowUp', 'ArrowLeft', 'PageUp'].includes(k)) { e.preventDefault(); go(cur - 1); }
+    else if (k === 'Home') { e.preventDefault(); go(0); }
+    else if (k === 'End') { e.preventDefault(); go(panels.length - 1); }
+  });
+
+  /* theme */
+  const themeBtn = $('[data-theme-toggle]');
+  function syncTheme() {
+    const light = root.dataset.theme === 'light';
+    themeBtn.setAttribute('aria-label', light ? 'Switch to dark theme' : 'Switch to light theme');
+    const m = $('meta[name="theme-color"]'); if (m) m.content = light ? '#ffe8dc' : '#1a0b2e';
+  }
+  themeBtn.addEventListener('click', () => {
+    root.dataset.theme = root.dataset.theme === 'light' ? 'dark' : 'light';
+    try { localStorage.setItem(KEY_THEME, root.dataset.theme); } catch (e) {}
+    syncTheme();
+  });
+  syncTheme();
+
+  /* booking sheet */
+  const wrap = $('[data-sheet]'); const sheet = $('.sheet', wrap); let lastFocus = null;
+  function sheetOpen() { return !wrap.hidden; }
+  function openSheet() {
+    lastFocus = document.activeElement; wrap.hidden = false;
+    requestAnimationFrame(() => requestAnimationFrame(() => wrap.classList.add('open')));
+    setTimeout(() => { const f = $('a, button', sheet); if (f) f.focus({ preventScroll: true }); }, 60);
+  }
+  function closeSheet() {
+    if (wrap.hidden) return;
+    wrap.classList.remove('open');
+    setTimeout(() => { wrap.hidden = true; }, calm ? 0 : 380);
+    if (lastFocus && lastFocus.focus) lastFocus.focus({ preventScroll: true });
+  }
+  $$('[data-book-open]').forEach(b => b.addEventListener('click', openSheet));
+  $$('[data-sheet-close]', wrap).forEach(b => b.addEventListener('click', closeSheet));
+  sheet.addEventListener('keydown', e => {
+    if (e.key !== 'Tab') return;
+    const f = $$('a, button', sheet); const first = f[0], last = f[f.length - 1];
+    if (e.shiftKey && document.activeElement === first) { e.preventDefault(); last.focus(); }
+    else if (!e.shiftKey && document.activeElement === last) { e.preventDefault(); first.focus(); }
+  });
+
+  /* the name fills the panel width. Scale from the current size and width (both settled), never set-then-measure:
+     under reduced motion every property has a .01ms transition, so a width read right after a size change is stale.
+     offsetWidth also ignores the stage's zoom transform. */
+  function fit() {
+    $$('[data-fit]').forEach(el => {
+      const span = el.firstElementChild; if (!span) return;
+      const avail = el.parentElement.clientWidth; if (!avail) return;
+      const fs = parseFloat(getComputedStyle(span).fontSize), w = span.offsetWidth;
+      if (fs && w) el.style.fontSize = Math.min(150, Math.floor(fs * avail / w * .99)) + 'px';
+    });
+  }
+  fit();
+  if (document.fonts) { document.fonts.ready.then(fit); document.fonts.addEventListener && document.fonts.addEventListener('loadingdone', fit); }
+
+  /* pause everything when the tab is hidden */
+  document.addEventListener('visibilitychange', () => {
+    const p = panels[cur]; if (!p) return;
+    p._videos.forEach(v => { if (document.hidden) v.pause(); else if (!calm && !p._userPaused) safePlay(v); });
+  });
+})();
+</script>
+</body>
+</html>
