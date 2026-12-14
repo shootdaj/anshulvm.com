@@ -14,7 +14,7 @@ addEventListener('message', e => { const m = e.data; if (m && m.type === 'design
 (function () {
   var r = document.documentElement;
   try {
-    r.setAttribute('data-theme', localStorage.getItem('anshulvm-v2-d5-theme') === 'light' ? 'light' : 'dark');
+    r.setAttribute('data-theme', 'dark');
   } catch (e) {}
   r.classList.add('js');
   if (matchMedia('(prefers-reduced-motion: reduce)').matches) r.classList.add('calm');
@@ -393,7 +393,6 @@ html[data-at="book"] .rail-r { opacity: 0; transform: translateY(16px); pointer-
       <span class="who-n">Anshul</span><span class="who-s" data-sec-label>Bangkok</span>
     </a>
     <div class="ctrls">
-      <button class="ibtn tap theme-btn" type="button" data-theme-toggle aria-label="Switch to light theme"><svg class="i sun"><use href="#ic-sun"/></svg><svg class="i moon"><use href="#ic-moon"/></svg></button>
       <button class="book-chip tap" type="button" data-book-open aria-haspopup="dialog"><span class="dot" aria-hidden="true"></span>Book</button>
     </div>
   </div>
@@ -532,7 +531,7 @@ html[data-at="book"] .rail-r { opacity: 0; transform: translateY(16px); pointer-
             </li>
             <li><h3>Los Angeles</h3>
               <ul class="vlist">
-                <li style="--i:5">Beach Please parties</li><li style="--i:6">Dockweiler Beach</li>
+                <li style="--i:5">Pattern Bar</li><li style="--i:6">Beach Please parties</li><li style="--i:7">Dockweiler Beach</li>
               </ul>
             </li>
           </ul>
@@ -770,7 +769,6 @@ html[data-at="book"] .rail-r { opacity: 0; transform: translateY(16px); pointer-
   const $$ = (s, r = document) => Array.from(r.querySelectorAll(s));
   const root = document.documentElement;
   const calm = root.classList.contains('calm');
-  const KEY_THEME = 'anshulvm-v2-d5-theme';
   const colMQ = matchMedia('(min-aspect-ratio: 3/4) and (min-height: 560px)');
   const panels = $$('.panel');
   const sections = $$('[data-step]');
@@ -989,20 +987,6 @@ html[data-at="book"] .rail-r { opacity: 0; transform: translateY(16px); pointer-
     else if (k === 'Home') { e.preventDefault(); go(0); }
     else if (k === 'End') { e.preventDefault(); go(panels.length - 1); }
   });
-
-  /* theme */
-  const themeBtn = $('[data-theme-toggle]');
-  function syncTheme() {
-    const light = root.dataset.theme === 'light';
-    themeBtn.setAttribute('aria-label', light ? 'Switch to dark theme' : 'Switch to light theme');
-    const m = $('meta[name="theme-color"]'); if (m) m.content = light ? '#ffe8dc' : '#1a0b2e';
-  }
-  themeBtn.addEventListener('click', () => {
-    root.dataset.theme = root.dataset.theme === 'light' ? 'dark' : 'light';
-    try { localStorage.setItem(KEY_THEME, root.dataset.theme); } catch (e) {}
-    syncTheme();
-  });
-  syncTheme();
 
   /* booking sheet */
   const wrap = $('[data-sheet]'); const sheet = $('.sheet', wrap); let lastFocus = null;
